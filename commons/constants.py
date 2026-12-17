@@ -38,5 +38,12 @@ GEMINI_ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models"
 GEMINI_API_KEY = os.getenv('GEMINI_API_KEY', '')
 GEMINI_FLASH_MODEL = "gemini-3-flash-preview"
 
+# Company AI platform (AI DIAL) - OpenAI-compatible gateway to Claude, GPT, etc.
+# Use with `AsyncAzureOpenAI(azure_endpoint=DIAL_ENDPOINT, api_key=DIAL_API_KEY, api_version=DIAL_API_VERSION)`
+DIAL_ENDPOINT = "https://ai-proxy.lab.epam.com"
+DIAL_API_KEY = os.getenv('DIAL_API_KEY', '')
+DIAL_API_VERSION = "2025-01-01-preview"
+DIAL_CLAUDE_HAIKU_MODEL = "claude-haiku-4-5@20251001"
+
 # User Service API configuration
 USER_SERVICE_ENDPOINT = "http://localhost:8041"
